@@ -12,7 +12,6 @@ const data = [{
 const Home = () => {
     return (
         <div>
-            hello
             <SearchBar />
             <MedicinesOnHomePage data={data}/>
         </div>
