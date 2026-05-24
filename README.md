@@ -1,16 +1,16 @@
-# React + Vite
+# Pharma
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This a medicine delivery app. 
 
-Currently, two official plugins are available:
+# How does it functions?
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- The User lands on the home page. There, they can search for a medicine either through a photo or through an ordinary text search. Or,
+  they can search among the available options.
 
-## React Compiler
+- Selecting a medicine leads you to medicineInfo.jsx where he can find information like the different prices at different locations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- As the user selects his medicines, he adds them to the cart.
 
-## Expanding the ESLint configuration
+- In the cart page, the user makes the payment or removes a medicine from his cart.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Lastly,There is the delivery page where a user gives his location and gets delivered his medicine.
